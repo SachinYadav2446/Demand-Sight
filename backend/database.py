@@ -9,9 +9,11 @@ load_dotenv()
 DB_URL_ENV = os.getenv("DATABASE_URL")
 
 if DB_URL_ENV and DB_URL_ENV.strip():
-    SQLALCHEMY_DATABASE_URL = DB_URL_ENV.strip()
-    if SQLALCHEMY_DATABASE_URL.startswith("postgres://"):
-        SQLALCHEMY_DATABASE_URL = SQLALCHEMY_DATABASE_URL.replace("postgres://", "postgresql://", 1)
+    SQLALCHEMY_DATABASE_URL = DB_URL_ENV.strip().strip('"').strip("'")
+    for _prefix in ("postgres://", "postgresql+psycopg://", "postgres+psycopg://", "postgresql://"):
+        if SQLALCHEMY_DATABASE_URL.startswith(_prefix):
+            SQLALCHEMY_DATABASE_URL = "postgresql+psycopg2://" + SQLALCHEMY_DATABASE_URL[len(_prefix):]
+            break
 else:
     _DB_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "demandsight_local.db")
     SQLALCHEMY_DATABASE_URL = f"sqlite:///{_DB_FILE}"
