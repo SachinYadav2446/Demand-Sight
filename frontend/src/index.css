@@ -66,3 +66,8 @@ body {
   background-color: #fdf6ef;
   color: #1a1a1a;
 }
+
+/* Dark mode map tiles without needing a basemap API key */
+.map-tiles-dark {
+  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(92%) grayscale(35%);
+}

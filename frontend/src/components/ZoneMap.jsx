@@ -247,8 +247,9 @@ export default function ZoneMap() {
               <FitBounds />
               <ZoomHandler zoom={zoom} />
               <TileLayer
-                url={isDark ? "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png" : "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"}
-                attribution='&copy; CARTO'
+                url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+                attribution='&copy; OpenStreetMap contributors'
+                className={isDark ? 'map-tiles-dark' : ''}
               />
               {zonesWithPositions.map((zone) => {
                 const radius = Math.max(4, Math.min(18, (zone.pickups / maxPickups) * 18));
