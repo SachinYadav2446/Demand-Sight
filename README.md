@@ -11,8 +11,10 @@
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Neon_Serverless-4169E1.svg?style=flat&logo=postgresql&logoColor=white)](https://neon.tech)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED.svg?style=flat&logo=docker&logoColor=white)](https://www.docker.com)
 [![TailwindCSS](https://img.shields.io/badge/TailwindCSS-v4-38B2AC.svg?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
+[![Live App](https://img.shields.io/badge/Live_App-Vercel-000000.svg?style=flat&logo=vercel&logoColor=white)](https://taxi-demand-forecasting-system-five.vercel.app/)
+[![API Status](https://img.shields.io/badge/API-Render-46E3B7.svg?style=flat&logo=render&logoColor=black)](https://taxi-demand-forecasting-system-3u2p.onrender.com/health)
 
-[Live Demo](#deployment) • [Architecture](#system-architecture) • [Features](#key-features) • [Quick Start](#getting-started) • [API Docs](#api-reference)
+[🚀 Live Demo](https://taxi-demand-forecasting-system-five.vercel.app/) • [📡 API Docs](https://taxi-demand-forecasting-system-3u2p.onrender.com/docs) • [Architecture](#system-architecture) • [Features](#key-features) • [Quick Start](#getting-started) • [Deployment](#-live-deployment--hosting)
 
 </div>
 
@@ -237,7 +239,17 @@ Interactive API documentation with Swagger UI is available at `/docs` on the bac
 
 ---
 
-## 🌐 Deployment Guide
+## 🌐 Live Deployment & Hosting
+
+| Service | Platform | Live URL |
+| :--- | :--- | :--- |
+| **Frontend (React + Vite SPA)** | Vercel | [taxi-demand-forecasting-system-five.vercel.app](https://taxi-demand-forecasting-system-five.vercel.app/) |
+| **Backend API (FastAPI + Docker)** | Render | [taxi-demand-forecasting-system-3u2p.onrender.com](https://taxi-demand-forecasting-system-3u2p.onrender.com) |
+| **Interactive API Docs (Swagger)** | Render | [/docs](https://taxi-demand-forecasting-system-3u2p.onrender.com/docs) |
+| **Health Check** | Render | [/health](https://taxi-demand-forecasting-system-3u2p.onrender.com/health) |
+| **Database** | Neon Serverless PostgreSQL | Pooled PostgreSQL (`2.7M+` rows) |
+
+> **Note:** The Render free tier spins down after 15 minutes of inactivity, so the first API request after idle time may take ~50 seconds to wake up.
 
 ### Deploy Backend to **Render**
 1. Connect repository `SachinYadav2446/Taxi-Demand-Forecasting-System-` to [Render](https://render.com).
