@@ -27,7 +27,6 @@ if _IS_SQLITE:
 else:
     connect_args = {
         "connect_timeout": 10,
-        "options": "-c idle_in_transaction_session_timeout=30000",
     }
     _engine_kwargs = {
         "pool_pre_ping": True,
